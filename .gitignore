@@ -6,3 +6,5 @@ Obj/
 Build/
 Builds/
 MemoryCaptures/
+*Cesium*.asset
+ProjectSettings/CesiumSettings.asset
